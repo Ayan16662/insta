@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: rgb(107, 238, 238);
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#container{
+   height: 400px;
+    width: 350px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: white;
+}
+#container img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  
+}
+#container i{
+    position: absolute;
+    font-size: 100px;
+    color: rgba(239, 234, 234, 0.8);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0;
+    transition: all ease 0.5s;
+}
+  
